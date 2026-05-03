@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 612" role="img" aria-label="12.5k calendar screen placeholder">
+  <rect width="300" height="612" fill="#0b0e0c"/>
+  <rect x="24" y="28" width="252" height="556" rx="30" fill="#0d110e"/>
+  <path d="M24 88h252" stroke="rgba(243,240,233,0.08)"/>
+  <text x="42" y="65" fill="#686e66" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="650">May</text>
+  <text x="230" y="65" fill="#686e66" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="650">Free</text>
+  <text x="42" y="142" fill="#f3f0e9" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="750">This month</text>
+  <g transform="translate(42 188)">
+    <rect width="28" height="28" rx="7" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.09)"/>
+    <rect x="36" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect x="72" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect x="108" width="28" height="28" rx="7" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.09)"/>
+    <rect x="144" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect x="180" width="28" height="28" rx="7" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.09)"/>
+    <rect y="38" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect x="36" y="38" width="28" height="28" rx="7" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.09)"/>
+    <rect x="72" y="38" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect x="108" y="38" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect x="144" y="38" width="28" height="28" rx="7" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.09)"/>
+    <rect x="180" y="38" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect y="76" width="28" height="28" rx="7" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.09)"/>
+    <rect x="36" y="76" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect x="72" y="76" width="28" height="28" rx="7" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.09)"/>
+    <rect x="108" y="76" width="28" height="28" rx="7" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.09)"/>
+    <rect x="144" y="76" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect x="180" y="76" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect y="114" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect x="36" y="114" width="28" height="28" rx="7" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.09)"/>
+    <rect x="72" y="114" width="28" height="28" rx="7" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.09)"/>
+    <rect x="108" y="114" width="28" height="28" rx="7" fill="#9bd8b1"/>
+    <rect x="144" y="114" width="28" height="28" rx="7" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.09)"/>
+    <rect x="180" y="114" width="28" height="28" rx="7" fill="#9bd8b1"/>
+  </g>
+  <rect x="42" y="502" width="216" height="54" rx="8" fill="rgba(243,240,233,0.04)" stroke="rgba(243,240,233,0.08)"/>
+  <text x="58" y="535" fill="#f3f0e9" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700">Full history</text>
+  <text x="165" y="535" fill="#686e66" font-family="Inter, system-ui, sans-serif" font-size="15">with Pro</text>
+</svg>
